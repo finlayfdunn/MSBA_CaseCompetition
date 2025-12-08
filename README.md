@@ -1,5 +1,5 @@
 # MSBA_CaseCompetition
-Hi Everyone. This is a portfolio that includes all of my individual notebooks from the 2025 MSBA Capstone Competition. 
+Hi Everyone. This portfolio includes all of my individual notebooks from the 2025 MSBA Capstone Competition. 
 
 Tools:
 - Python: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
